@@ -143,5 +143,28 @@ Arion is free software released under the **GNU General Public License v3.0 or l
 - **Phase 2: Build & Start**: Completed. Build artifacts created in `dist/`.
 - **Phase 3: Verification**: Completed. Verified presence of AppImage, deb, and snap packages.
 
+## How to Run
+
+You can run the application using one of the generated binaries in the `dist/` directory:
+
+### AppImage
+```bash
+chmod +x dist/arion-0.3.4.AppImage
+./dist/arion-0.3.4.AppImage
+```
+
+### Debian Package (.deb)
+```bash
+sudo dpkg -i dist/arion_0.3.4_amd64.deb
+arion
+```
+
+### Snap
+```bash
+sudo snap install dist/arion_0.3.4_amd64.snap --dangerous
+arion
+```
+
+
 
 
