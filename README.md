@@ -136,3 +136,12 @@ Arion is free software released under the **GNU General Public License v3.0 or l
 - You may use, modify, and redistribute the project under the GPL terms (including commercial use).
 - Distributions and derivative works must provide source code and remain licensed under the GPL.
 - See the [LICENSE](./LICENSE) file for the complete text and guidance on applying the GPL to your changes.
+
+## Deployment Status
+
+- **Phase 1: Dependencies & Configuration**: Completed. Dependencies installed successfully.
+- **Phase 2: Build & Start**: Completed. Build artifacts created in `dist/`.
+- **Phase 3: Verification**: Completed. Verified presence of AppImage, deb, and snap packages.
+
+
+
